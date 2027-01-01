@@ -7,7 +7,8 @@ track (TypeScript + Node.js/Express, 30 min/day).
 
 - [x] Day 26: scaffold — Express + TypeScript (ESM), env validation (Zod),
       `/health`, JSON 404, shared HTTP server ready for WebSocket upgrades
-- [ ] WebSocket server (`ws`) with connection lifecycle + heartbeat
+- [x] Day 27: WebSocket server (`ws`, `/ws`) with connection lifecycle,
+      welcome/ping-pong JSON protocol and heartbeat (missed pong => terminate)
 - [ ] Rooms: join/leave, room-scoped broadcast
 - [ ] Auth on socket connect (JWT from phase 2 patterns)
 - [ ] Message history (PostgreSQL + Drizzle) with pagination
